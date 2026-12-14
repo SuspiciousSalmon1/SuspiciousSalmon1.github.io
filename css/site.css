@@ -532,7 +532,9 @@ main, .hud { transition: opacity .4s ease; }
   position: absolute;
   top: 54px;
   right: 0;
-  width: 100%;
+  width: max-content;
+  min-width: 100%;
+  max-width: calc(100vw - 24px);
   padding: 1rem 1.1rem;
   border-radius: 16px;
   background: var(--card);
@@ -543,11 +545,12 @@ main, .hud { transition: opacity .4s ease; }
 
 .wx-card h3 {
   margin: 0 0 .5rem;
-  font: 900 1.25rem/1.1 var(--display);
+  font: 900 1.125rem/1.1 var(--display);
+  white-space: nowrap;
 }
 
 .wx-card dl { display: grid; grid-template-columns: auto 1fr; gap: .2rem .9rem; margin: 0 0 .6rem; }
-.wx-card dt { color: var(--muted); font-weight: 200; letter-spacing: .1em; text-transform: uppercase; font-size: .6875rem; align-self: center; }
+.wx-card dt { color: var(--muted); font-weight: 300; font-size: .8125rem; align-self: center; }
 .wx-card dd { margin: 0; }
 .wx-card .attr { margin: .4rem 0 0; font-size: .75rem; color: var(--muted); }
 .wx-card .attr a { display: inline-flex; min-height: 44px; align-items: center; margin: -12px 0; }
@@ -828,7 +831,7 @@ main, .hud { transition: opacity .4s ease; }
 @media (max-width: 720px), (max-aspect-ratio: 4/5) {
   .weather { width: 12.5rem; }
   .wx-hide-narrow { display: none; }
-  .wx-card { width: min(19rem, calc(100vw - 24px)); }
+  .wx-card { min-width: min(19rem, calc(100vw - 24px)); }
   .back span { display: none; }
   .back { width: 44px; padding: 0; justify-content: center; }
 
