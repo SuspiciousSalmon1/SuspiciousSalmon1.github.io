@@ -1,5 +1,5 @@
 ---
-title: My current project
+title: Building a c http server-client manually
 date: 14/12/2026
 summary: http from first foundations
 ---
