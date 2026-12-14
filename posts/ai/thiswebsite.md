@@ -14,5 +14,5 @@ TODO:
 basically finish cd/ci pipelines, be able to upload blog/md files without halting the whole GitPages page every time
 
 ---
+
 Repository: https://github.com/SuspiciousSalmon1/SuspiciousSalmon1.github.io
----
