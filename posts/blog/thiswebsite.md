@@ -1,6 +1,6 @@
 ---
 title: AI slop in MY website
-date: 14/12/2026
+date: 14-12-2026
 summary: chat gbt make website
 ---
 
