@@ -1,6 +1,6 @@
 ---
 title: Agentic workflows and web design
-date: 2026-14-12
+date: 14-12-2026
 summary: Using system design and good principles to create a simple website, from a simple concept
 ---
 
