@@ -1,6 +1,6 @@
 ---
 title: Agentic workflows and web design
-date: 14-12-2026
+date: 14/12/2026
 summary: Using system design and good principles to create a simple website, from a simple concept
 ---
 
@@ -10,4 +10,4 @@ Firstly: Designed website, with pages, actions and desired features
 
 Then was refining and development, using anthropic's prompt pyramid, then had the llm interview for any features that had been made vague. I have installed skills, of course, including: [ponytail](https://github.com/dietrichgebert/ponytail), [anthropic frontend design](https://claude.com/marketplace/plugins/frontend-design), among some others. This was remarkably easy.
 
-# Repository
+Repository: https://github.com/SuspiciousSalmon1/SuspiciousSalmon1.github.io
