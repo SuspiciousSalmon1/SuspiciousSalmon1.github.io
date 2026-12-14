@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<!-- SPDX-License-Identifier: MIT -->
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Euan Williams-Cobley</title>
+<meta name="description" content="Euan Williams-Cobley: blog, skills and projects.">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#070b1a">
+<meta name="license" content="MIT" id="license-meta">
+<link rel="license" href="LICENSE.txt" id="license-link">
+<link rel="preload" href="fonts/fraunces-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/jetbrainsmono-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="site.config.json" as="fetch" crossorigin>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/site.css">
+<script type="module" src="js/main.js"></script>
+</head>
+<body class="booting">
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-sunrise" viewBox="0 0 24 24"><path d="M2 20h20M6.5 20a5.5 5.5 0 0 1 11 0M12 3v7M9 6l3-3 3 3M3.8 14.8l1.5 1M20.2 14.8l-1.5 1"/></symbol>
+  <symbol id="i-sunset" viewBox="0 0 24 24"><path d="M2 20h20M6.5 20a5.5 5.5 0 0 1 11 0M12 3v7M9 7l3 3 3-3M3.8 14.8l1.5 1M20.2 14.8l-1.5 1"/></symbol>
+  <symbol id="i-clear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></symbol>
+  <symbol id="i-cloudy" viewBox="0 0 24 24"><path d="M7 18h10.5a4 4 0 0 0 .3-8A6 6 0 0 0 6.3 10.6 3.8 3.8 0 0 0 7 18z"/></symbol>
+  <symbol id="i-rain" viewBox="0 0 24 24"><path d="M7 15h10.5a4 4 0 0 0 .3-8A6 6 0 0 0 6.3 7.6 3.8 3.8 0 0 0 7 15zM8.5 18l-1 3M12.5 18l-1 3M16.5 18l-1 3"/></symbol>
+  <symbol id="i-snow" viewBox="0 0 24 24"><path d="M7 15h10.5a4 4 0 0 0 .3-8A6 6 0 0 0 6.3 7.6 3.8 3.8 0 0 0 7 15zM8 18.5v.01M12 20.5v.01M16 18.5v.01M10 22v.01M14 22v.01"/></symbol>
+  <symbol id="i-fog" viewBox="0 0 24 24"><path d="M3 8h14M6 12h15M3 16h13M7 20h11"/></symbol>
+  <symbol id="i-thunder" viewBox="0 0 24 24"><path d="M7 15h10.5a4 4 0 0 0 .3-8A6 6 0 0 0 6.3 7.6 3.8 3.8 0 0 0 7 15zM12.5 15l-2 3.5h3.5l-2 3.5"/></symbol>
+  <symbol id="i-flake" viewBox="0 0 24 24"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7M9.5 3.5 12 6l2.5-2.5M9.5 20.5 12 18l2.5 2.5M3.6 10.4l3.4-.9-.9-3.4M20.4 13.6l-3.4.9.9 3.4M6.1 17.9l.9-3.4-3.4-.9M17.9 6.1l-.9 3.4 3.4.9"/></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="M14.5 5.5 8 12l6.5 6.5"/></symbol>
+  <symbol id="i-peak" viewBox="0 0 24 24"><path d="M2 20 9.5 7l4 6.5 2.5-3.5L22 20zM7.5 10.5l2 1.5 1.8-1.5"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+</svg>
+
+<div class="stage" id="stage" aria-hidden="true">
+  <svg class="sky" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" focusable="false">
+    <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="s-top"/><stop offset=".85" class="s-bottom"/></linearGradient></defs>
+    <rect width="1600" height="900" fill="url(#sky)"/>
+    <g class="stars"><circle cx="683" cy="92" r="2.4"/><circle cx="1353" cy="40" r="1.28"/><circle cx="1117" cy="63" r="1.92"/><circle cx="1214" cy="44" r="1.6"/><circle cx="96" cy="59" r="2.4"/><circle cx="876" cy="50" r="1.6"/><circle cx="206" cy="297" r="2.4"/><circle cx="141" cy="304" r="1.28"/><circle cx="477" cy="338" r="1.28"/><circle cx="1202" cy="314" r="2.4"/><circle cx="122" cy="128" r="1.28"/><circle cx="1160" cy="83" r="1.92"/><circle cx="878" cy="88" r="1.28"/><circle cx="1189" cy="172" r="1.6"/><circle cx="231" cy="312" r="1.6"/><circle cx="782" cy="64" r="1.28"/><circle cx="1176" cy="46" r="1.6"/><circle cx="1036" cy="363" r="2.4"/><circle cx="663" cy="253" r="2.4"/><circle cx="760" cy="168" r="1.6"/><circle cx="388" cy="372" r="1.6"/><circle cx="188" cy="309" r="1.92"/><circle cx="1096" cy="268" r="1.92"/><circle cx="1514" cy="244" r="1.92"/><circle cx="1267" cy="52" r="1.28"/><circle cx="1068" cy="229" r="1.6"/><circle cx="1570" cy="190" r="1.6"/><circle cx="1021" cy="230" r="1.28"/><circle cx="1388" cy="54" r="1.92"/><circle cx="716" cy="370" r="1.92"/><circle cx="1237" cy="269" r="2.4"/><circle cx="160" cy="62" r="1.92"/><circle cx="990" cy="372" r="1.28"/><circle cx="144" cy="374" r="1.92"/><circle cx="1345" cy="310" r="2.4"/><circle cx="602" cy="212" r="1.92"/><circle cx="66" cy="251" r="1.92"/><circle cx="364" cy="328" r="1.28"/></g>
+    <g id="moon" class="moon" transform="translate(-200 -200)"><path d="M0-30A30 30 0 1 0 0 30 24 30 0 1 1 0-30z"/></g>
+    <g id="sun" class="sun" transform="translate(-200 -200)"><circle r="56" class="halo"/><circle r="40"/></g>
+  </svg>
+  <div class="world" id="world-a">
+    <svg class="far" viewBox="0 0 3200 1800" width="3200" height="1800" focusable="false">
+      <path class="f-far" d="M0 1000 140 900l120 50 160-130 140 80 140-60 160 100 640 40 160-120 160 70 180-130 160 100 180-70 180 90 180-60 200 90 160-70 140 60v860H0z"/>
+    </svg>
+    <div class="layer layer-ski">
+      <svg viewBox="0 0 3200 1800" width="3200" height="1800" focusable="false">
+        <path class="f-snow-l" d="M0 664L1400 860C1900 930 2500 1150 3200 1360V1800H0Z"/>
+        <path class="f-snow-r" d="M0 1600L1400 1580C2000 1520 2700 1580 3200 1660V1800H0Z"/>
+        <path class="track" d="M1698 964 1708 968 1721 974 1735 981 1751 989 1769 998 1788 1007 1808 1016 1828 1026 1849 1035 1870 1044 1890 1053 1911 1061 1930 1068 1949 1074 1967 1079 1985 1083 2003 1086 2021 1089 2039 1091 2057 1093 2075 1094 2092 1096 2110 1097 2128 1100 2146 1102 2163 1106 2181 1110 2198 1115 2216 1121 2234 1128 2251 1136 2269 1145 2287 1154 2305 1164 2322 1173 2340 1183 2358 1193 2376 1203 2394 1212 2412 1220 2430 1228 2448 1235 2466 1241 2484 1246 2501 1251 2519 1255 2536 1258 2554 1261 2571 1264 2588 1268 2606 1271 2624 1275 2642 1279 2660 1283 2679 1289 2698 1296 2718 1303 2739 1312 2760 1322 2782 1333 2805 1344 2828 1355 2850 1367 2873 1378 2895 1390 2917 1401 2939 1411 2959 1420 2979 1429 2998 1436 3016 1442 3034 1448 3051 1452 3069 1456 3086 1460 3102 1463 3118 1465 3133 1468 3147 1470 3159 1471 3171 1473 3182 1474 3191 1475 3199 1477M1702 956 1712 961 1724 967 1739 974 1755 982 1773 990 1791 999 1811 1009 1832 1018 1852 1027 1873 1036 1894 1045 1914 1053 1933 1060 1951 1066 1969 1070 1987 1074 2004 1077 2022 1080 2040 1082 2058 1083 2075 1085 2093 1086 2111 1088 2129 1090 2147 1093 2165 1096 2183 1100 2202 1105 2220 1112 2238 1119 2256 1127 2274 1136 2292 1145 2310 1154 2328 1164 2345 1174 2363 1184 2381 1193 2399 1202 2417 1210 2434 1218 2452 1225 2469 1231 2487 1236 2504 1240 2521 1244 2538 1247 2556 1250 2573 1253 2590 1256 2608 1259 2626 1263 2645 1267 2663 1272 2682 1278 2702 1284 2722 1292 2744 1301 2765 1311 2788 1322 2810 1333 2833 1344 2856 1356 2879 1367 2901 1378 2923 1389 2944 1399 2965 1409 2984 1417 3002 1424 3020 1430 3037 1435 3055 1439 3072 1443 3088 1447 3104 1450 3120 1452 3134 1454 3148 1456 3161 1458 3173 1459 3184 1460 3193 1462 3201 1463M1818 1013 1827 1019 1838 1027 1851 1036 1866 1046 1882 1058 1899 1069 1917 1082 1936 1094 1955 1106 1974 1118 1993 1129 2012 1139 2031 1147 2048 1154 2066 1160 2084 1164 2101 1167 2119 1168 2137 1170 2155 1170 2173 1171 2191 1171 2209 1171 2227 1172 2245 1174 2263 1176 2281 1180 2298 1185 2316 1191 2334 1199 2353 1207 2371 1217 2389 1227 2408 1238 2427 1249 2445 1259 2464 1270 2483 1281 2502 1291 2520 1300 2539 1308 2558 1315 2577 1321 2595 1326 2612 1330 2630 1333 2647 1335 2664 1337 2682 1339 2699 1341 2717 1343 2736 1346 2755 1350 2775 1354 2796 1359 2818 1366 2842 1374 2869 1385 2898 1396 2928 1408 2960 1422 2992 1435 3024 1449 3055 1463 3085 1476 3113 1489 3139 1501 3162 1511 3181 1520 3197 1526M1822 1007 1832 1013 1843 1020 1856 1029 1871 1040 1887 1051 1904 1062 1922 1075 1940 1087 1959 1099 1978 1110 1997 1121 2016 1130 2034 1139 2052 1146 2068 1151 2085 1155 2103 1157 2120 1159 2138 1160 2155 1160 2173 1161 2191 1161 2209 1161 2228 1162 2246 1164 2264 1166 2283 1170 2302 1175 2320 1181 2339 1189 2357 1198 2376 1207 2395 1218 2413 1228 2432 1239 2451 1250 2469 1261 2488 1271 2507 1281 2525 1290 2544 1298 2562 1305 2580 1310 2597 1315 2615 1318 2632 1321 2649 1323 2666 1325 2683 1327 2701 1329 2719 1331 2738 1334 2758 1337 2778 1342 2799 1347 2822 1354 2847 1362 2874 1372 2903 1384 2933 1396 2965 1409 2997 1423 3029 1437 3060 1451 3090 1464 3118 1477 3144 1488 3167 1498 3187 1507 3203 1514"/>
+        <path class="f-tree-l" d="M1722 899L1717 917H1720L1713 931H1722ZM1712 914L1706 931H1709L1702 946H1712ZM1747 914L1741 932H1744L1737 946H1747ZM1820 919L1814 937H1817L1810 951H1820ZM1778 920L1772 938H1775L1768 952H1778ZM1701 930L1695 948H1698L1691 963H1701ZM1837 932L1830 951H1834L1827 965H1837ZM1744 940L1738 958H1741L1734 973H1744ZM1864 941L1858 959H1861L1854 974H1864ZM1805 944L1799 963H1802L1795 978H1805ZM1771 949L1765 968H1768L1761 983H1771ZM1894 952L1888 971H1891L1884 986H1894ZM1827 956L1821 975H1824L1817 990H1827ZM1859 966L1853 985H1856L1849 1001H1859ZM1892 969L1885 988H1889L1881 1004H1892ZM2646 1164L2637 1189H2642L2632 1210H2646ZM2694 1177L2686 1202H2690L2680 1223H2694ZM2725 1190L2716 1216H2721L2711 1237H2725ZM2668 1194L2659 1220H2664L2654 1242H2668ZM2770 1196L2761 1222H2766L2756 1243H2770ZM2695 1215L2686 1242H2691L2681 1263H2695ZM2774 1237L2765 1264H2770L2759 1286H2774Z"/>
+        <path class="f-tree-r" d="M1722 899L1728 917H1725L1732 931H1722ZM1712 914L1718 931H1715L1722 946H1712ZM1747 914L1753 932H1750L1757 946H1747ZM1820 919L1826 937H1823L1830 951H1820ZM1778 920L1784 938H1780L1787 952H1778ZM1701 930L1707 948H1704L1711 963H1701ZM1837 932L1843 951H1839L1846 965H1837ZM1744 940L1751 958H1747L1754 973H1744ZM1864 941L1870 959H1867L1874 974H1864ZM1805 944L1811 963H1808L1815 978H1805ZM1771 949L1778 968H1774L1782 983H1771ZM1894 952L1900 971H1897L1904 986H1894ZM1827 956L1834 975H1830L1838 990H1827ZM1859 966L1866 985H1862L1870 1001H1859ZM1892 969L1898 988H1895L1902 1004H1892ZM2646 1164L2654 1189H2649L2659 1210H2646ZM2694 1177L2703 1202H2698L2708 1223H2694ZM2725 1190L2734 1216H2729L2739 1237H2725ZM2668 1194L2676 1220H2672L2682 1242H2668ZM2770 1196L2779 1222H2774L2784 1243H2770ZM2695 1215L2704 1242H2699L2710 1263H2695ZM2774 1237L2783 1264H2778L2789 1286H2774Z"/>
+      </svg>
+    </div>
+    <div class="layer layer-peak">
+      <svg viewBox="0 0 3200 1800" width="3200" height="1800" focusable="false">
+        <path class="f-face-l" d="M0 1290 220 1228 420 1150 590 1062 740 962 870 862 980 760 1070 668 1150 582 1222 500 1290 432 1350 380 1350 380 1376 500 1410 620 1440 740 1490 880 1560 1020 1650 1160 1760 1320 1880 1500 2000 1800 0 1800Z"/>
+        <path class="f-face-r" d="M1350 380 1376 500 1410 620 1440 740 1490 880 1560 1020 1650 1160 1760 1320 1880 1500 2000 1800 2750 1800 1665 700 1579 612 1490 522 1411 442 1350 380Z"/>
+        <path class="f-crag" d="M1000 820 1060 760 1040 840ZM1130 880 1180 800 1170 900ZM1250 860 1290 790 1290 900ZM1580 900 1620 860 1640 950ZM1720 980 1770 930 1790 1020ZM1340 960 1370 900 1380 1000Z"/>
+        <path class="f-snow-l" d="M1350 380 1290 432 1222 500 1150 582 1070 668 1108 648 1150 694 1196 660 1238 716 1286 680 1330 730 1384 696 1436 726 1410 620 1376 500Z"/>
+        <path class="f-snow-r" d="M1350 380 1376 500 1410 620 1436 726 1482 768 1522 734 1566 782 1608 742 1634 772 1665 700 1579 612 1490 522 1411 442 1350 380Z"/>
+        <path class="f-near" d="M0 1330C180 1300 380 1286 600 1300S980 1350 1180 1380 1560 1460 1760 1560 2080 1800 2080 1800H0Z"/>
+        <path class="f-tree-l" d="M778 1295L773 1311H776L770 1324H778ZM476 1297L471 1313H474L468 1326H476ZM874 1300L868 1316H871L865 1329H874ZM381 1303L376 1319H379L373 1332H381ZM454 1303L448 1319H451L445 1333H454ZM830 1305L825 1322H828L821 1336H830ZM251 1313L245 1331H248L241 1345H251ZM331 1315L326 1332H329L322 1346H331ZM871 1316L866 1333H869L862 1348H871ZM172 1316L166 1334H169L162 1348H172ZM287 1319L281 1336H284L277 1351H287ZM221 1321L215 1339H219L212 1353H221ZM103 1323L97 1341H100L93 1356H103ZM361 1330L355 1349H359L351 1364H361ZM265 1337L259 1357H262L255 1372H265ZM216 1338L210 1357H213L206 1373H216ZM462 1339L456 1358H459L452 1373H462ZM66 1348L60 1368H63L55 1384H66ZM1108 1349L1101 1369H1105L1097 1386H1108ZM118 1350L111 1370H115L107 1387H118ZM913 1352L906 1372H910L902 1388H913ZM247 1352L240 1372H244L236 1388H247ZM184 1353L177 1373H181L173 1390H184ZM953 1354L946 1375H950L942 1391H953ZM325 1357L318 1378H322L314 1395H325ZM778 1359L771 1380H774L766 1397H778ZM1003 1363L996 1384H1000L992 1401H1003ZM409 1365L402 1386H406L398 1404H409ZM275 1366L267 1387H271L263 1405H275ZM833 1368L825 1389H829L821 1406H833ZM1177 1372L1169 1394H1173L1165 1411H1177ZM223 1373L216 1394H220L212 1412H223ZM338 1376L331 1398H335L326 1416H338ZM920 1384L912 1407H917L908 1426H920ZM790 1391L782 1414H787L778 1433H790ZM120 1392L113 1415H117L108 1434H120ZM1024 1394L1017 1417H1021L1012 1436H1024ZM1095 1396L1087 1419H1091L1082 1438H1095ZM459 1396L451 1419H456L446 1439H459ZM1283 1397L1275 1421H1280L1271 1440H1283ZM153 1397L145 1421H150L141 1440H153ZM1320 1404L1312 1428H1317L1307 1448H1320ZM317 1410L309 1434H314L304 1454H317ZM121 1411L113 1436H117L108 1456H121ZM915 1412L907 1437H912L902 1457H915ZM1037 1415L1029 1440H1033L1023 1460H1037ZM1453 1416L1445 1441H1450L1440 1461H1453ZM1190 1417L1182 1442H1186L1176 1462H1190ZM822 1421L814 1446H818L808 1467H822ZM189 1425L180 1450H185L175 1471H189ZM1322 1426L1313 1452H1318L1308 1473H1322ZM99 1428L91 1454H95L85 1475H99ZM869 1428L860 1454H865L855 1475H869ZM958 1433L949 1459H954L944 1481H958ZM1566 1439L1557 1465H1562L1552 1487H1566ZM796 1440L787 1466H792L782 1488H796ZM922 1440L913 1467H918L907 1489H922ZM1026 1441L1017 1468H1022L1012 1490H1026ZM1420 1444L1410 1471H1415L1405 1494H1420ZM1310 1447L1300 1475H1306L1295 1497H1310ZM1503 1448L1494 1475H1499L1488 1498H1503Z"/>
+        <path class="f-tree-r" d="M778 1295L784 1311H781L787 1324H778ZM476 1297L482 1313H479L485 1326H476ZM874 1300L879 1316H876L882 1329H874ZM381 1303L387 1319H384L390 1332H381ZM454 1303L459 1319H456L463 1333H454ZM830 1305L836 1322H833L839 1336H830ZM251 1313L256 1331H253L260 1345H251ZM331 1315L337 1332H334L341 1346H331ZM871 1316L877 1333H874L881 1348H871ZM172 1316L178 1334H174L181 1348H172ZM287 1319L293 1336H290L297 1351H287ZM221 1321L227 1339H224L231 1353H221ZM103 1323L109 1341H106L113 1356H103ZM361 1330L368 1349H364L372 1364H361ZM265 1337L271 1357H268L275 1372H265ZM216 1338L223 1357H219L227 1373H216ZM462 1339L469 1358H465L473 1373H462ZM66 1348L73 1368H69L77 1384H66ZM1108 1349L1115 1369H1111L1119 1386H1108ZM118 1350L125 1370H121L129 1387H118ZM913 1352L920 1372H916L924 1388H913ZM247 1352L254 1372H250L258 1388H247ZM184 1353L191 1373H187L195 1390H184ZM953 1354L960 1375H956L964 1391H953ZM325 1357L332 1378H329L337 1395H325ZM778 1359L785 1380H781L789 1397H778ZM1003 1363L1010 1384H1006L1015 1401H1003ZM409 1365L416 1386H412L421 1404H409ZM275 1366L282 1387H278L286 1405H275ZM833 1368L840 1389H836L844 1406H833ZM1177 1372L1184 1394H1180L1189 1411H1177ZM223 1373L231 1394H227L235 1412H223ZM338 1376L346 1398H342L350 1416H338ZM920 1384L928 1407H924L932 1426H920ZM790 1391L798 1414H794L803 1433H790ZM120 1392L128 1415H124L133 1434H120ZM1024 1394L1032 1417H1028L1037 1436H1024ZM1095 1396L1103 1419H1098L1108 1438H1095ZM459 1396L467 1419H463L472 1439H459ZM1283 1397L1291 1421H1287L1296 1440H1283ZM153 1397L161 1421H157L166 1440H153ZM1320 1404L1328 1428H1324L1333 1448H1320ZM317 1410L326 1434H321L331 1454H317ZM121 1411L129 1436H125L134 1456H121ZM915 1412L924 1437H919L929 1457H915ZM1037 1415L1045 1440H1041L1051 1460H1037ZM1453 1416L1462 1441H1457L1467 1461H1453ZM1190 1417L1199 1442H1194L1204 1462H1190ZM822 1421L831 1446H826L836 1467H822ZM189 1425L198 1450H193L203 1471H189ZM1322 1426L1330 1452H1326L1336 1473H1322ZM99 1428L108 1454H103L113 1475H99ZM869 1428L878 1454H873L883 1475H869ZM958 1433L967 1459H962L973 1481H958ZM1566 1439L1575 1465H1570L1581 1487H1566ZM796 1440L805 1466H800L811 1488H796ZM922 1440L931 1467H926L936 1489H922ZM1026 1441L1035 1468H1030L1041 1490H1026ZM1420 1444L1429 1471H1424L1434 1494H1420ZM1310 1447L1319 1475H1314L1325 1497H1310ZM1503 1448L1512 1475H1507L1518 1498H1503Z"/>
+        <path class="f-snow-lit" d="M0 1478C320 1452 700 1458 1000 1480S1500 1540 1700 1620 1960 1800 1960 1800H0Z"/>
+        <path class="f-snow-shadow" d="M0 1640C400 1610 900 1620 1300 1660S1700 1760 1760 1800H0Z"/>
+        <g class="cabin">
+          <rect class="f-rock" x="665" y="1338" width="14" height="36"/>
+          <rect class="f-cabin" x="570" y="1392" width="120" height="80"/>
+          <path class="f-rock" d="M553 1398 630 1336l77 62z"/>
+          <path class="f-snow-lit" d="M550 1394 630 1329l80 65-9 6-71-58-71 58z"/>
+          <rect class="f-glow" x="588" y="1410" width="30" height="24"/>
+          <path class="f-cabin" d="M602 1410v24M588 1422h30"/>
+          <rect class="f-rock" x="640" y="1420" width="28" height="52"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+  <div class="room" id="room">
+    <div class="world" id="world-b">
+      <svg viewBox="0 0 1600 900" width="1600" height="900" focusable="false">
+        <defs>
+          <linearGradient id="sky2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="s-top"/><stop offset="1" class="s-bottom"/></linearGradient>
+          <clipPath id="pane"><rect x="186" y="166" width="328" height="268"/></clipPath>
+        </defs>
+        <rect width="1600" height="900" class="f-room-wall"/>
+        <rect y="640" width="1600" height="260" class="f-room-floor"/>
+        <rect y="632" width="1600" height="10" class="f-desk"/>
+        <rect x="170" y="150" width="360" height="300" rx="6" class="f-desk"/>
+        <g clip-path="url(#pane)">
+          <rect x="186" y="166" width="328" height="268" fill="url(#sky2)"/>
+          <g class="stars"><circle cx="230" cy="200" r="2"/><circle cx="300" cy="190" r="1.5"/><circle cx="420" cy="215" r="2"/><circle cx="470" cy="185" r="1.5"/><circle cx="360" cy="240" r="1.5"/><circle cx="250" cy="260" r="1.5"/></g>
+          <path class="f-far" d="M186 360l60-50 50 30 70-70 60 50 50-30 38 30v114H186z"/>
+          <path class="f-near" d="M186 400l90-40 80 30 90-60 68 40v64H186z"/>
+          <path class="f-snow-lit" d="M346 330l20-20 20 20-10 6-10-8-10 8z"/>
+        </g>
+        <path class="f-desk" d="M346 166v268M186 296h328"/>
+        <rect x="560" y="560" width="760" height="24" rx="4" class="f-desk"/>
+        <rect x="590" y="584" width="22" height="200" class="f-desk"/>
+        <rect x="1268" y="584" width="22" height="200" class="f-desk"/>
+        <rect x="905" y="536" width="70" height="26" class="monitor-body"/>
+        <rect x="860" y="552" width="160" height="10" rx="3" class="monitor-body"/>
+        <rect x="690" y="230" width="500" height="310" rx="14" class="monitor-body"/>
+        <rect x="706" y="246" width="468" height="278" class="f-surface"/>
+      </svg>
+    </div>
+  </div>
+</div>
+
+<header class="hud">
+  <a class="back" id="back" href="#/" aria-keyshortcuts="Escape"><svg class="icon" aria-hidden="true"><use href="#i-peak"/></svg><span>Back to peak</span></a>
+  <div class="weather" id="weather" data-mode="local">
+    <div class="wx-body region" id="wx-body"></div>
+    <div class="wx-card" id="wx-card" hidden></div>
+    <p class="sr-only" id="wx-live" aria-live="polite"></p>
+  </div>
+</header>
+
+<main>
+  <section class="view view-summit" id="view-summit" aria-labelledby="name" data-dx="-6vw">
+    <div class="card summit-card">
+      <h1 class="name" id="name" tabindex="-1">Euan <span class="nowrap">Williams-Cobley</span></h1>
+      <p class="about">I build things for the web and write about how they were made, with and without AI. This mountain is where they live.</p>
+      <p class="about small">Views are my own and are not those of the University of York.</p>
+      <div class="contact region" id="contact"></div>
+      <nav class="cta" aria-label="Sections">
+        <a class="btn" href="#/projects">Skills &amp; Projects</a>
+        <a class="btn primary" href="#/blog" aria-keyshortcuts="ArrowRight">Blog</a>
+      </nav>
+    </div>
+    <footer class="foot">
+      <p>Your approximate location (rounded to about 1 km) is sent to Open-Meteo to fetch weather and sunrise/sunset times. This site does not store it.</p>
+      <p>See <button type="button" class="link" data-privacy>Privacy</button>. &copy; 2026 Euan Williams-Cobley &middot; Code: <a href="LICENSE.txt">MIT</a> &middot; Posts: <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" rel="license">CC BY-NC-ND 4.0</a> &middot; <button type="button" class="link" data-privacy>Privacy &amp; licences</button></p>
+    </footer>
+  </section>
+
+  <section class="view view-blog" id="view-blog" aria-labelledby="blog-title" data-dx="6vw">
+    <div class="card blog-card" id="blog-card">
+      <div class="blog-head">
+        <a class="icon-btn" href="#/blog" id="blog-back" aria-label="Back to the posts" hidden><svg class="icon" aria-hidden="true"><use href="#i-back"/></svg></a>
+        <h2 class="title" id="blog-title" tabindex="-1">Blog</h2>
+      </div>
+      <div class="blog-list region" id="blog-list" data-scroll tabindex="0"></div>
+      <article class="blog-reader region" id="blog-reader" data-scroll tabindex="0" aria-labelledby="blog-reader-title" hidden></article>
+    </div>
+  </section>
+
+  <section class="view view-projects" id="view-projects" aria-labelledby="screen-title">
+    <h2 class="sr-only" id="screen-title">Skills &amp; Projects</h2>
+    <div class="tabs" role="tablist" aria-label="Skills and projects">
+      <button type="button" role="tab" id="tab-ai" aria-controls="panel-ai" aria-selected="true" data-tab="ai">AI-assisted</button>
+      <button type="button" role="tab" id="tab-non-ai" aria-controls="panel-non-ai" aria-selected="false" tabindex="-1" data-tab="non-ai">Non-AI</button>
+      <button type="button" role="tab" id="tab-repos" aria-controls="panel-repos" aria-selected="false" tabindex="-1" data-tab="repos">Repositories</button>
+    </div>
+    <div class="panes">
+      <div class="pane region" role="tabpanel" id="panel-ai" aria-labelledby="tab-ai" data-scroll tabindex="0"></div>
+      <div class="pane region" role="tabpanel" id="panel-non-ai" aria-labelledby="tab-non-ai" data-scroll tabindex="0" hidden></div>
+      <div class="pane region" role="tabpanel" id="panel-repos" aria-labelledby="tab-repos" data-scroll tabindex="0" hidden></div>
+      <article class="reader" id="reader" hidden aria-labelledby="reader-title">
+        <div class="reader-bar">
+          <a class="icon-btn" href="#/projects" id="reader-back" aria-label="Back to the list"><svg class="icon" aria-hidden="true"><use href="#i-back"/></svg></a>
+          <label class="toggle"><input type="checkbox" id="auto"><span>Auto-scroll</span></label>
+          <label class="speed"><span>Speed</span><input type="range" id="speed" min="1" max="5" value="2"></label>
+        </div>
+        <div class="reader-body region" id="reader-body" data-scroll tabindex="0"></div>
+      </article>
+    </div>
+  </section>
+</main>
+
+<dialog class="privacy" id="privacy" aria-labelledby="privacy-title">
+  <div class="privacy-inner" data-scroll>
+    <button type="button" class="icon-btn close" id="privacy-close" aria-label="Close"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+    <h2 id="privacy-title">Privacy &amp; licences</h2>
+    <p>Euan Williams-Cobley is responsible for this site. Contact: <span id="privacy-email"></span>.</p>
+    <p>If you allow it, your coordinates (rounded to two decimal places, about 1 km) and your IP address are sent to Open-Meteo (OpenMeteo GmbH, an independent controller) to fetch weather and sunrise/sunset times. Open-Meteo may log them for up to 90 days. GitHub Pages, which hosts this site, also logs visitor IP addresses.</p>
+    <p>This site uses no cookies, no browser storage, no analytics and no advertising. You can withdraw location access at any time in your browser's site settings; the site then uses its default location, York.</p>
+    <p>To exercise your data-protection rights, contact the email address above.</p>
+    <h3>Licences</h3>
+    <ul>
+      <li>Code (HTML, CSS, JavaScript, scene artwork, build scripts): <a href="LICENSE.txt">MIT</a>.</li>
+      <li>Posts: <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a>.</li>
+      <li>Third-party code and fonts, including Fraunces and JetBrains Mono under the SIL Open Font License: <a href="THIRD_PARTY_NOTICES.txt">third-party notices</a>.</li>
+      <li>Weather data by <a href="https://open-meteo.com/">Open-Meteo.com</a>, under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</li>
+    </ul>
+  </div>
+</dialog>
+
+<p class="sr-only" id="announcer" aria-live="polite"></p>
+</body>
+</html>

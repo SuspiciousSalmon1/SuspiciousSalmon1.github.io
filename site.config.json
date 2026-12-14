@@ -1,0 +1,10 @@
+{
+  "contact": {
+    "general": { "user": "euan1010", "domain": "outlook.com" },
+    "academic": { "user": "jcj541", "domain": "york.ac.uk" }
+  },
+  "fallbackLocation": { "name": "York", "label": "University of York, Heslington", "latitude": 53.946, "longitude": -1.053 },
+  "skiLocation": { "name": "Val d'Isère", "country": "France", "latitude": 45.448, "longitude": 6.98, "elevation": 1850 },
+  "temperatureUnit": "celsius",
+  "githubUser": "SuspiciousSalmon1"
+}

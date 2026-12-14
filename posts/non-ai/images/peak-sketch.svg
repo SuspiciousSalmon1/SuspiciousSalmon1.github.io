@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+<title>Peak at sunset</title>
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b3f7a"/><stop offset="1" stop-color="#f08a5d"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="860" cy="470" r="70" fill="#ffb070"/>
+<path d="M0 520 180 410l120 60 160-150 120 90 140-110 160 120 140-60 180 100v215H0z" fill="#6f557a"/>
+<path d="M0 600 260 470l200-140 120-90 60 50 140 120 180 90 240 60v115H0z" fill="#34304c"/>
+<path d="M580 240l-60 50-40 40 40 6 30-20 30 30 20-60zM580 240l60 50 40 40-40 6-30-20-20 20z" fill="#ffc9a8"/>
+</svg>
